@@ -19,7 +19,7 @@
 .card{position:relative;z-index:2;width:min(100%,430px);background:rgba(255,255,255,.76);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,.95);box-shadow:0 28px 90px rgba(38,123,170,.18),inset 0 1px 0 #fff}
 .ring{position:absolute;inset:-5px;border-radius:50%;background:conic-gradient(from 0deg,#fff,#50bff2,#1688c7,#d9f5ff,#fff);animation:spin 3s linear infinite;filter:drop-shadow(0 0 14px rgba(44,166,224,.32))}
 .ring:after{content:"";position:absolute;inset:4px;border-radius:50%;background:#fff}@keyframes spin{to{transform:rotate(360deg)}}
-.cta{background:linear-gradient(100deg,#168dcc,#52c4f3);box-shadow:0 12px 28px rgba(24,145,202,.28);transition:transform .2s,box-shadow .2s}.cta:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(24,145,202,.36)}
+.cta{min-height:70px;background:linear-gradient(100deg,#087fca 0%,#20b6ed 52%,#087fca 100%);background-size:200% 100%;box-shadow:0 14px 32px rgba(24,145,202,.36),inset 0 1px 0 rgba(255,255,255,.3);transition:transform .2s,box-shadow .2s,background-position .35s;font-size:17px;letter-spacing:.055em}.cta:hover{transform:translateY(-3px);background-position:100% 0;box-shadow:0 18px 38px rgba(24,145,202,.44),inset 0 1px 0 rgba(255,255,255,.35)}.cta:active{transform:translateY(0) scale(.985)}.cta:disabled{opacity:.82;cursor:wait}
 .pulse{animation:pulse 2.2s infinite}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(53,174,229,.36)}70%{box-shadow:0 0 0 16px rgba(53,174,229,0)}100%{box-shadow:0 0 0 0 rgba(53,174,229,0)}}
 @media(max-height:720px){body{overflow:auto}.card{padding:1.5rem!important}.scene{position:fixed}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
@@ -51,7 +51,7 @@ body>.pb-brandbar{position:fixed!important;top:0!important;left:0!important;righ
 <div class="rounded-2xl border border-sky-100 bg-white/80 px-3 py-3"><i class="fa-solid fa-bolt text-sky-500 mb-2"></i><div class="text-xs font-bold text-slate-700">Quick Join Request</div></div>
 </div>
 <div class="w-full rounded-2xl border border-sky-100 bg-sky-50/90 px-4 py-4 mb-6 flex items-center justify-center gap-3"><span class="text-[11px] font-extrabold uppercase tracking-[.16em] text-slate-500">Join window</span><span id="timer" class="text-2xl font-black tracking-widest text-sky-600 tabular-nums">10:00</span></div>
-<button id="joinBtn" class="cta pulse w-full rounded-2xl py-4 px-5 text-white font-extrabold tracking-wide flex items-center justify-center gap-3"><i class="fa-brands fa-telegram text-2xl"></i><span id="btnText">JOIN MUMBAI MALIK CHANNEL</span></button>
+<button id="joinBtn" class="cta pulse w-full rounded-2xl py-5 px-5 text-white font-black tracking-wide flex items-center justify-center gap-3"><i class="fa-brands fa-telegram text-3xl"></i><span id="btnText">JOIN CHANNEL FREE</span></button>
 <p id="status" role="status" class="min-h-5 text-xs text-slate-500 mt-4"></p>
 <div class="text-[10px] uppercase tracking-[.18em] text-slate-400 mt-2"><i class="fa-solid fa-lock mr-1"></i> Secure connection</div>
 </main>
